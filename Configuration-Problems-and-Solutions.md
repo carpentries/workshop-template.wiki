@@ -160,6 +160,10 @@ so that the community can find a resolution.
 
     * Ensure that the Software Carpentry installer has run. Try re-executing the installer.
 
+* calling `nano` from the shell doesn't work and returns 'Redirection is not supported'
+
+    * Reinstall Git Bash, and during the install process, be sure to `Select "Use Windows' default console window"` (which is not the default option)
+
 *   The Git Bash window does not open to full screen.
 
     * One has to change the settings. When searching for the program, right click on Git Bash, and select 'Properties'. On the 'Layout' tab, change the size to roughly 237x69.
