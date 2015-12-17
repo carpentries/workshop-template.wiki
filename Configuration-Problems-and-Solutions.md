@@ -99,6 +99,16 @@ so that the community can find a resolution.
   * It is okay to ignore this warning, and the next "do you really want to harm your computer?"
   * See issue [swcarpentry/workshop-template#146](https://github.com/swcarpentry/workshop-template/issues/146)
 
+*   Wrong Python version runs, despite Anaconda appearing to install right version, *or* `numpy` or `matplotlib` won't import, despite Anaconda having them installed, *or* `nosetests` script fails with error `Failed to import module nose`.
+    *    Check with the student: do they have `ArcGIS` installed on the machine, and have they opened it since installing Anaconda.
+    *    If yes, ArcGIS has stomped all over the Python environment variables.
+    *    A short term solution is to
+         1. Create an environment (`conda create -n swc python=3`)
+         2. Switch to environment (`activate swc`). When Anaconda does this, it overwrites the Python environment variables.
+         3. (*First time only*) Update packages in environment (`conda install numpy matplotlib nose`)
+         4. When done, go back to default (`deactivate swc`). This will restore the environment variables.
+    *    If asked, it [seems to be possible](https://my.usgs.gov/confluence/pages/viewpage.action?pageId=540116867) to install Anaconda so it plays nicely with `ArcGIS`, but is not straightforward.
+
 **Mac(Anaconda)**
 
 *  If a ValueError about locale and UTF-8 occurs when launching IPython notebook, this document
