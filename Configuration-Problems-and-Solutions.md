@@ -69,6 +69,10 @@ so that the community can find a resolution.
     *   If all else fails and the user has Canopy,
         notebooks can be opened and run directly from the Canopy GUI.
 
+*   The IPython kernel dies soon after starting in old OSX using Safari (see [this issue](https://github.com/swcarpentry/workshop-template/issues/281#))
+    * Make Chrome or Firefox the default browser
+    * Try `ipython notebook` again from the terminal.
+
 **Windows (Anaconda)**
 
 *   Anaconda apps aren't running (i.e. IPython).
