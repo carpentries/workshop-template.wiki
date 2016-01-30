@@ -224,7 +224,8 @@ so that the community can find a resolution.
         ~~~
 
 **Linux**
-
+*   The recommend configuration for `gedit` doesn't work.
+    * Check `gedit`'s version with `gedit --version` and update it to `3.x`.
 *   Permission denied (public key) on pushing to Github.
     *   This has several causes and thus several solutions: [GitHub has a list](https://help.github.com/articles/error-permission-denied-publickey).
         In a nutshell:
