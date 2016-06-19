@@ -24,12 +24,11 @@ so that the community can find a resolution.
         this will place users in a home directory with Desktop as a subdirectory.
         `cd` then `cd Desktop` will place users on their Desktop.
 
-*   Copy/paste doesn't work in the command window
+*   Copy/paste doesn't work
     *   To copy,
-        right click the title bar and go to Edit->Mark.
-        Then you can use the mouse to select text and anything you select is copied.
-        You can use Edit->Paste to paste,
-        or the Insert key is a shortcut.
+        start by right clicking the title bar and select Edit->Mark.
+        Use the mouse to select text, then press Enter to copy the selected text.
+        To paste, use Edit->Paste or the Insert key.
 
 ---
 
