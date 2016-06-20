@@ -25,10 +25,10 @@ so that the community can find a resolution.
         `cd` then `cd Desktop` will place users on their Desktop.
 
 *   Copy/paste doesn't work
-    *   To copy,
-        start by right clicking the title bar and select Edit->Mark.
-        Use the mouse to select text, then press Enter to copy the selected text.
-        To paste, use Edit->Paste or the Insert key.
+    * Right click the title bar and select Properties. In the Options tab, make sure
+      QuickEdit Mode is checked. When QuickEdit mode is enabled, you can select text
+      using the mouse cursor and right-click to copy it. To paste text, right-click
+      when no text is selected.
 
 ---
 
