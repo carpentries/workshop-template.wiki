@@ -1,9 +1,9 @@
-Despite our best efforts to ensure that bootcamp attendees configure their computers ahead of time,
-installation and configuration issues pop up frequently during bootcamps.
+Despite our best efforts to ensure that workshop attendees configure their computers ahead of time,
+installation and configuration issues pop up frequently during workshops.
 This page collates common configuration problems encountered by instructors and presents their solutions.
 
 Please feel free to edit this page to add new problems and solutions to the appropriate sections as you encounter them.
-The only requirement is that you should have only add a problem
+The only requirement is that you should only add a problem
 once you have identified and confirmed a solution
 that at least worked for the cases that you encountered personally.
 If you encounter a problem that you don't know how to solve,
