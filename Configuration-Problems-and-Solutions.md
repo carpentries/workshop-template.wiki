@@ -246,6 +246,8 @@ so that the community can find a resolution.
         managing SSH keys when these are already managed with OpenSSH.
         [Disable SSH keyring support in Gnome](https://wiki.gnome.org/Projects/GnomeKeyring/Ssh). 
 
+---
+
 #### SQL (sqlite3)
 **Mac**
 
