@@ -119,6 +119,22 @@ so that the community can find a resolution.
 
 ---
 
+#### R
+
+**All**
+
+* When trying to install a package from RStudio, an error returns saying it is not available.
+
+The issue is that when trying to install a package (specifically `dplyr`) from RStudio, `install.packages("dplyr")` returns an error saying that the package is not available for this version of R.
+
+This was happening on a brand new installation of R and RStudio from the links in the workshop page.
+
+The problem seems to be that there was an older version of R installed in the computer and RStudio was picking this one up by default, instead of the newer. (You can check this with `sessionInfo()`). All the machines involved were running Windows, but other OS may be have show the same behavior.
+
+Forcing RStudio to run the newer version of R fixed the problem.  [This post explains how to switch between R versions on RStudio and different operating systems](https://support.rstudio.com/hc/en-us/articles/200486138-Using-Different-Versions-of-R).
+
+---
+
 #### Git
 
 **All**
