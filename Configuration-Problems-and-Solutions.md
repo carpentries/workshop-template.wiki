@@ -212,7 +212,7 @@ Forcing RStudio to run the newer version of R fixed the problem.  [This post exp
 **Mac**
 
 *   Running the `git` command fails with an error like `Illegal operation`.
-    *   It appears that git 1.9.x is incompatible with Mac OS X 10.6 and 10.7.  [Version 1.8.4.2](https://code.google.com/p/git-osx-installer/downloads/detail?name=git-1.8.4.2-intel-universal-snow-leopard.dmg) works for Mac OS X 10.6.8 (newest release of Snow Leopard).  Other older installers are available from [http://sourceforge.net/projects/git-osx-installer/files/](http://sourceforge.net/projects/git-osx-installer/files/). 
+    *   It appears that git 1.9.x is incompatible with Mac OS X 10.6 and 10.7.  [Version 1.8.4.2](https://code.google.com/p/git-osx-installer/downloads/detail?name=git-1.8.4.2-intel-universal-snow-leopard.dmg) works for Mac OS X 10.6.8 (newest release of Snow Leopard).  Other older installers are available from [http://sourceforge.net/projects/git-osx-installer/files/](http://sourceforge.net/projects/git-osx-installer/files/) or [https://code.google.com/archive/p/git-osx-installer/downloads](https://code.google.com/archive/p/git-osx-installer/downloads). 
 
 *   Running `git` on Mac OS X 10.8.5 produced an error message reporting "lazy symbol binding failed".
     *   Most online advice involved installing XCode with the command line tools,
