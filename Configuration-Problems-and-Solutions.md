@@ -72,6 +72,16 @@ so that the community can find a resolution.
     * Make Chrome or Firefox the default browser
     * Try `ipython notebook` again from the terminal.
 
+*   The ggplot package does not get installed by conda (see [this issue](https://github.com/datacarpentry/python-ecology-lesson/issues/164))
+    * Try `pip install -U ggplot` (pip should be provided by anaconda).
+    * If that fails, try:
+
+        ~~~
+        conda create -n py34 python=3.4 anaconda
+        source activate py34
+        conda install -c conda-forge ggplot
+        ~~~
+
 **Windows (Anaconda)**
 
 *   Anaconda apps aren't running (i.e. IPython).
