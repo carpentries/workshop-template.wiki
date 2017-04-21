@@ -30,6 +30,18 @@ so that the community can find a resolution.
       using the mouse cursor and right-click to copy it. To paste text, right-click
       when no text is selected.
 
+*   User would like to use nano
+    * in git bash, run the following commands:
+
+        ~~~
+        curl -L -O http://www.nano-editor.org/dist/v2.2/NT/nano-2.2.6.zip
+        unzip nano-2.2.6.zip -d nano-2.2.6
+        echo "alias nano='winpty `pwd`/nano-2.2.6/nano'" >~/.bashrc
+        ~~~    
+   
+    Then quit and restart git bash.
+
+
 ---
 
 #### Python
