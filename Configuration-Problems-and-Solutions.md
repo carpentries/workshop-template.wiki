@@ -331,3 +331,9 @@ clean :
 $ make clean
 rm -f sample1.txt sample2.txt
 ```
+
+Another solution is to add the following at the start of the Makefile:
+```
+SHELL=C:/Windows/System32/cmd.exe
+```
+However, the former is preferable as it uses Make's own functions and does not lead to an unportable Makefile.
