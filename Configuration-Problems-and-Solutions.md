@@ -293,3 +293,41 @@ Forcing RStudio to run the newer version of R fixed the problem.  [This post exp
 
 [workshop-template]: http://github.com/swcarpentry/workshop-template
 [git-osx-installer]: http://sourceforge.net/projects/git-osx-installer/files/
+
+---
+
+#### Make
+
+**Windows (Git Bash)**
+
+This problem arose on Git Bash `git version 1.9.4.msysgit.1` and make `GNU Make 3.81` on Windows 7 SP 1.
+
+Using a wildcard in an action can throw an exception e.g.
+
+```
+all :
+        touch sample1.txt
+        touch sample2.txt
+
+clean : 
+        rm -f *.txt
+```
+```
+$ make all
+touch sample1.txt
+touch sample2.txt
+$ make clean
+c:\Users\mjj\.swc\lib\make\bin\make.exe: Interrupt/Exception caught (code = 0xc0
+0000fd, addr = 0x4227d3)
+```
+
+One fix is to use Make's `$(wildcard ...)` function e.g.
+
+```
+clean : 
+        rm -f $(wildcard sample*.txt)
+```
+```
+$ make clean
+rm -f sample1.txt sample2.txt
+```
