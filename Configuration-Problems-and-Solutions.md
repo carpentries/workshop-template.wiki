@@ -296,6 +296,7 @@ export PATH=/c/path-to-nano.exe-folder:$PATH
 ---
 
 #### SQL (sqlite3)
+
 **Mac**
 
 *    Issue with sqlite3 and no readline support on the macs.  That is, up arrow will not return the last command typed.  This can be fixed, but requires installing sqlite3 from source: [sqlite3 shipts without readline support](http://muadib.blogspot.com/2005/04/sqlite3-ships-without-readline-support.html).
@@ -311,8 +312,7 @@ export PATH=/c/path-to-nano.exe-folder:$PATH
 
 This problem arose on Git Bash `git version 1.9.4.msysgit.1` and make `GNU Make 3.81` on Windows 7 SP 1.
 
-Using a wildcard in an action can throw an exception e.g.
-
+Using a wildcard in an action can throw an exception e.g. given `Makefile`:
 ```
 all :
         touch sample1.txt
@@ -326,12 +326,9 @@ $ make all
 touch sample1.txt
 touch sample2.txt
 $ make clean
-c:\Users\mjj\.swc\lib\make\bin\make.exe: Interrupt/Exception caught (code = 0xc0
-0000fd, addr = 0x4227d3)
+c:\Users\mjj\.swc\lib\make\bin\make.exe: Interrupt/Exception caught (code = 0xc00000fd, addr = 0x4227d3)
 ```
-
 One fix is to use Make's `$(wildcard ...)` function e.g.
-
 ```
 clean : 
         rm -f $(wildcard sample*.txt)
@@ -340,11 +337,35 @@ clean :
 $ make clean
 rm -f sample1.txt sample2.txt
 ```
-
-Another solution is to add the following at the start of the Makefile:
+Another solution is to add the following at the start of the `Makefile`:
 ```
 SHELL=C:/Windows/System32/cmd.exe
 ```
 However, the former is preferable as it uses Make's own functions and does not lead to an unportable Makefile.
 
+**Windows (Git Bash)**
+
+This problem arose on Git Bash `git version 1.9.4.msysgit.1` and make `GNU Make 3.81` on Windows 7 SP 1.
+
 Using `>` in a Makefile can also cause the above exception, in which case the solution is to use the `SHELL` assignment as above.
+
+**Debian (unknown version)**
+
+If `$(wildcard ...)` throws a `SegmentationFault` then use the contents of the expression e.g. replace:
+```
+rm -f $(wildcard *.dat)
+```
+with
+```
+rm -f *.dat
+```
+For variable assignments e.g.
+```
+TXT_FILES= $(wildcard books/*.txt)
+```
+use `shell` and `find` e.g.
+```
+TXT_FILES=$(shell find books -name "*.txt")
+```
+
+
