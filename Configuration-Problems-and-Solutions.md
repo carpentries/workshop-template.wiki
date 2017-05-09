@@ -346,3 +346,5 @@ Another solution is to add the following at the start of the Makefile:
 SHELL=C:/Windows/System32/cmd.exe
 ```
 However, the former is preferable as it uses Make's own functions and does not lead to an unportable Makefile.
+
+Using `>` in a Makefile can also cause the above exception, in which case the solution is to use the `SHELL` assignment as above.
