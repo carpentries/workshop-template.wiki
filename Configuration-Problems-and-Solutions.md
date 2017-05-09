@@ -211,6 +211,14 @@ Forcing RStudio to run the newer version of R fixed the problem.  [This post exp
 
     * Ensure that the Software Carpentry installer has run. Try re-executing the installer.
 
+* `nano` has been installed but calling `nano` returns `command not found`
+
+    * Edit `.bash_profile and add
+
+```
+export PATH=/c/...path to nano.exe directory:$PATH
+```
+
 * calling `nano` from the shell doesn't work and returns 'Redirection is not supported'
 
     * Reinstall Git Bash, and during the install process, be sure to `Select "Use Windows' default console window"` (which is not the default option)
