@@ -213,10 +213,11 @@ Forcing RStudio to run the newer version of R fixed the problem.  [This post exp
 
 * `nano` has been installed but calling `nano` returns `command not found`
 
+    * Find nano.exe on your computer
     * Edit `.bash_profile and add
 
 ```
-export PATH=/c/...path to nano.exe directory:$PATH
+export PATH=/c/path_to_nano.exe_directory:$PATH
 ```
 
 * calling `nano` from the shell doesn't work and returns 'Redirection is not supported'
