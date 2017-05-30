@@ -193,6 +193,7 @@ Forcing RStudio to run the newer version of R fixed the problem.  [This post exp
       laptop).
     * A workaround is to use `https://bitbucket.org/USER/REPOSITORY` and they will be prompted for their
       username and password.
+    * A similar issue can impact GitHub users - instructions to manually generate SSH keys are located at https://gist.github.com/adamjohnson/5682757
 
 *   Configuring the git editor to a Windows program like Notepad++.exe is not intuitive.
     If the path to the program is not in the PATH,
