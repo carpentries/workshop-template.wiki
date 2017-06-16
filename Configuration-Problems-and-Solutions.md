@@ -19,6 +19,14 @@ so that the community can find a resolution.
 *   None of the bash commands seem to work, although the student opened "Git Bash" and the command window is open
     *   Ensure that the student has run the program `mysys` and not `git-cmd` - the latter will not open the bash emulator environment.
 
+* Command `python` will not open interpreter
+    *   Anaconda3 now recommends users by default to NOT add anaconda path to Windows PATH environment variable. To create 
+        an alias for `python`, create a .bashrc file in the home directory and include this in the first line: `alias 
+        python="C:/**complete path to your python.exe file in the Anaconda3 folder**"`
+    *   For me, this looks like `alias python="C:/Users/rbavery/AppData/Local/Continuum/Anaconda3/python.exe"`
+    *   Save the .bashrc file. If a .bash_profile exits, delete or move it as it will conflict with .bashrc
+    *   Close and reopen GitBash. `python` should open the interpreter
+
 *   User has created/saved files and doesn't know where they are
     *   Have users run `cd` after opening Git Bash and before doing anything else -
         this will place users in a home directory with Desktop as a subdirectory.
