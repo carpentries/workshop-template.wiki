@@ -19,7 +19,7 @@ so that the community can find a resolution.
 *   None of the bash commands seem to work, although the student opened "Git Bash" and the command window is open
     *   Ensure that the student has run the program `mysys` and not `git-cmd` - the latter will not open the bash emulator environment.
 
-* Command `python` will not open interpreter
+* Command `python` will not open interpreter, even though Anaconda has been installed
     *   Anaconda3 now recommends users by default to NOT add anaconda path to Windows PATH environment variable. To create 
         an alias for `python`, create a .bashrc file in the home directory and include this in the first line: `alias 
         python="C:/**complete path to your python.exe file in the Anaconda3 folder**"`
