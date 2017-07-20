@@ -376,5 +376,12 @@ use `shell` and `find` e.g.
 ```
 TXT_FILES=$(shell find books -name "*.txt")
 ```
+#### Open Refine
 
+**Windows**
 
+If Open Refine closes immediately after opening, use the command prompt to navigate to the openrefine directory.  Type `refine` to run the refine.bat script - this will give you error messages you can look at.
+
+OpenRefine requires Java JRE to be installed.  You can install it from [here](http://www.oracle.com/technetwork/java/javase/downloads/jre8-downloads-2133155.html)
+
+Sometimes the environment variable for Java gets unset if an installation gets messed up.  To fix, open windows explorer and right click on My Computer.  Under the advanced tab click on Environment variables.  Add an environment variable called JAVA_HOME and navigate to where java is installed (usually \Program Files\Java\jdkx.y.z)
