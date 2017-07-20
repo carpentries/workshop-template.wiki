@@ -376,6 +376,8 @@ use `shell` and `find` e.g.
 ```
 TXT_FILES=$(shell find books -name "*.txt")
 ```
+---
+
 #### Open Refine
 
 **Windows**
