@@ -165,7 +165,7 @@ Forcing RStudio to run the newer version of R fixed the problem.  [This post exp
 
 **Mac**
 
-Installing dplr might require a complier.  If the learner hasn't installed the xcode command line tools the installation will fail.  This can be fixed by opening a terminal window and typing `xcode-select --install`.
+Installing dplyr might require a complier.  If the learner hasn't installed the xcode command line tools the installation will fail.  This can be fixed by opening a terminal window and typing `xcode-select --install`.
 
 ---
 
