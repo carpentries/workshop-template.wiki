@@ -49,6 +49,8 @@ so that the community can find a resolution.
    
     Then quit and restart git bash.
 
+*   Git Bash appears to be installed correctly, but the terminal/cmd window isn't starting
+    * It may be that the HOME environment variable is not set.
 
 ---
 
