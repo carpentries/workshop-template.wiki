@@ -52,6 +52,17 @@ so that the community can find a resolution.
 *   Git Bash appears to be installed correctly, but the terminal/cmd window isn't starting
     * It may be that the HOME environment variable is not set.
 
+*   Command-line programs with interactive prompts (e.g. `python`, `ipython`, `sqlite3`) hang and don't allow the user to type commands. This can arise if, when installing Git for Windows, on the installer page for Configuring the terminal emulator to use with Git Bash options, the user selects MinTTY. Adding aliases for the programs to `.bash_profile` can fix this (suggested at https://stackoverflow.com/questions/32597209/python-not-working-in-the-command-line-of-git-bash): 
+
+    ~~~
+    alias python='winpty python.exe'
+    alias ipython='winpty ipython.exe'
+    alias sqlite3='winpty sqlite3.exe'
+    ~~~
+
+    * This problem arose under Windows 10 with Git for Windows 2.15.1.2 64-bit.
+
+
 ---
 
 #### Python
