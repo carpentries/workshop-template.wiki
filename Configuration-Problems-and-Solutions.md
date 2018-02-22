@@ -158,8 +158,8 @@ so that the community can find a resolution.
 * Jupyter notebook terminal window opens, then crashes with no output or explanation.
     *    Check their username to see if it has a space. If so
          1. open the windows command line cmd as administrator
-         2. cd to the windows system Users directory (eg. C:\Users)
-         3. mklink /d _nameWithoutSpace_ _"name with space"_
+         2. cd to the windows system Users directory (eg. `cd C:\Users`)
+         3. `mklink /d nameWithoutSpace "name with space"` replacing _"name with space"_ with the username and _nameWithoutSpace_ with a variant of their username with no spaces
          4. edit their jupyter notebook shortcut, changing the start in field to the link you just made, put the two arguments before %USERPROFILE% in double quotes, and replace %USERPROFILE% in the target field with the link you just made
     *    This process makes a soft link (symlink) to their users directory without changing their windows username, and uses the soft link for the jupyter notebook.
 
