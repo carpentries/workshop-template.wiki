@@ -155,6 +155,14 @@ so that the community can find a resolution.
          4. When done, go back to default (`deactivate swc`). This will restore the environment variables.
     *    If asked, it [seems to be possible](https://my.usgs.gov/confluence/pages/viewpage.action?pageId=540116867) to install Anaconda so it plays nicely with `ArcGIS`, but is not straightforward.
 
+* Jupyter notebook terminal window opens, then crashes with no output or explanation.
+    *    Check their username to see if it has a space. If so
+         1. open the windows command line cmd as administrator
+         2. cd to the windows system Users directory (eg. C:\Users)
+         3. mklink /d _nameWithoutSpace_ _"name with space"_
+         4. edit their jupyter notebook shortcut, changing the start in field to the link you just made, put the two arguments before %USERPROFILE% in double quotes, and replace %USERPROFILE% in the target field with the link you just made
+    *    This process makes a soft link (symlink) to their users directory without changing their windows username, and uses the soft link for the jupyter notebook.
+
 **Mac(Anaconda)**
 
 *  If a ValueError about locale and UTF-8 occurs when launching IPython notebook, this document
