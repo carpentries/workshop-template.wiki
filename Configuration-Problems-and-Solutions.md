@@ -284,6 +284,7 @@ export PATH=/c/path-to-nano.exe-folder:$PATH
         which is a 1.6 GByte download...
     *   Note that as April 2015, XCode for Mac OS X 10.8.5 is no longer available from the App Store, so you'll need to get an older version from the [Apple Developer website](https://developer.apple.com/downloads). For that you'll need a Developer account with Apple (so probably an instructor should do download this in advance and keep it in a USB stick).
     *   The Snow Leopard images from the [git-osx-installer][] project work too, and don't require an XCode download.
+    *   Some High Sierra (10.13.4) machines require the download of Xcode from the App Store. The download, which is available, is 5.25 GB, so this should be done prior to the lesson. 
 
 *   Trying to clone a repository from github fails with an error like `error: SSL certificate problem, verify that the CA cert is OK`
     *   A temporary fix that should allow the learner to progress with the lesson is to run
