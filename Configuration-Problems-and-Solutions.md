@@ -62,7 +62,11 @@ so that the community can find a resolution.
 
     * This problem arose under Windows 10 with Git for Windows 2.15.1.2 64-bit.
 
+**Mac (Git Bash)**
 
+*   Some High Sierra (10.13.4) machines require the download of Xcode from the App Store. The download, which is available, is 5.25 GB, so this should be done prior to the lesson.
+
+*   Installing git requires that Settings < Security & Privacy < General allow an exception to install the program 
 ---
 
 #### Python
