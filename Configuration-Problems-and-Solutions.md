@@ -338,7 +338,7 @@ export PATH=/c/path-to-nano.exe-folder:$PATH
 
 **Mac**
 
-*    Issue with sqlite3 and no readline support on the macs.  That is, up arrow will not return the last command typed.  This can be fixed, but requires installing sqlite3 from source: [sqlite3 shipts without readline support](http://muadib.blogspot.com/2005/04/sqlite3-ships-without-readline-support.html).
+*    Issue with sqlite3 and no readline support on the macs.  That is, up arrow will not return the last command typed.  This can be fixed, but requires installing sqlite3 from source: [sqlite3 ships without readline support](http://muadib.blogspot.com/2005/04/sqlite3-ships-without-readline-support.html).
 
 [workshop-template]: http://github.com/swcarpentry/workshop-template
 [git-osx-installer]: http://sourceforge.net/projects/git-osx-installer/files/
