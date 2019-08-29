@@ -11,6 +11,11 @@ please raise it in an issue in the [repo][workshop-template]
 so that the community can find a resolution.
 
 ---
+#### International Keyboards
+
+Students with non-US keyboards may have difficulty finding some of the special symbols such as tilde(`~`), square brackets(`[]`), single(`'`) and double quotes(`"`), etc. as they may not be on their keyboard at all.
+
+For Mac, see https://support.apple.com/en-us/HT201794 which doesn't really help. Please contribute your solutions here.
 
 #### Bash
 
