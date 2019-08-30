@@ -34,7 +34,7 @@ Here's an example of finding special characters on the French keyboard:
 | `{`       | alt+( |
 | `}`       | alt+) |
 | `[`       | alt+shift+( |
-| `]`       | alt+shift+} |
+| `]`       | alt+shift+) |
 
 
 You can add additional keyboard input sources for other languages if you want to see
