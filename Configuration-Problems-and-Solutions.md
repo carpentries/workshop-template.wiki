@@ -47,6 +47,7 @@ Please contribute Windows instructions.
 ##### Linux
 
 Please contribute Linux instructions.
+---
 
 #### Bash
 
