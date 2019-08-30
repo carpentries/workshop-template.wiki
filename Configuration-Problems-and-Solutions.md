@@ -13,9 +13,40 @@ so that the community can find a resolution.
 ---
 #### International Keyboards
 
-Students with non-US keyboards may have difficulty finding some of the special symbols such as tilde(`~`), square brackets(`[]`), single(`'`) and double quotes(`"`), etc. as they may not be on their keyboard at all.
+Students with non-US keyboards may have difficulty finding some of the special symbols such as tilde(`~`), square brackets(`[]`), curly brackets (`{}`), single(`'`) and double quotes(`"`), etc. as they may not be visibly labeled on their keyboard at all.
 
-For Mac, see https://support.apple.com/en-us/HT201794 which doesn't really help. Please contribute your solutions here.
+##### Mac
+
+Go to System Preferences, Keyboard, Input Sources. You'll see a visual representation of your keyboard
+and what characters are available when you hold down the alt and shift keys (separately or together).
+These keys may have a different label depending on the language. For example the shift key may simply
+show a large arrow pointing up. [This Apple Support page](https://support.apple.com/en-us/HT201794) shows
+(barely legible) images of international keyboards. You can also check `Show Input menu in menu bar`
+and then from the menu bar you can select `Show Keyboard Viewer` and it will show you the labels on
+the various modifier keys for the selected language.
+
+
+Here's an example of finding special characters on the French keyboard:
+
+| character | key(s) |
+| --------- | ------ |
+| `~`       | alt+n  |
+| `{`       | alt+( |
+| `}`       | alt+) |
+| `[`       | alt+shift+( |
+| `]`       | alt+shift+} |
+
+
+You can add additional keyboard input sources for other languages if you want to see
+what an alternate language keyboard will look like, even if you don't have one.
+
+##### Windows
+
+Please contribute Windows instructions.
+
+##### Linux
+
+Please contribute Linux instructions.
 
 #### Bash
 
