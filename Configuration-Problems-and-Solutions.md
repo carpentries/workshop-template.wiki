@@ -26,7 +26,7 @@ and then from the menu bar you can select `Show Keyboard Viewer` and it will sho
 the various modifier keys for the selected language.
 
 
-Here's an example of finding special characters on the French keyboard:
+Here's an example of finding special characters on the French keyboard (AZERTY?):
 
 | character | key(s) |
 | --------- | ------ |
