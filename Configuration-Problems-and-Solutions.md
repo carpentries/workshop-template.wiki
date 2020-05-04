@@ -112,7 +112,7 @@ Please contribute Linux instructions.
 
 **All**
 
-*   Command `ipython notebook` fails with an error like `ipython not found`.
+*   Command `jupyter notebook` fails with an error like `jupyter not found`.
     *   It's very likely that Canopy or Anaconda did not properly append the path to its Python installation to the system path.
         (On Canopy,
         this easily occurs if students do not open GUI after installation
@@ -135,18 +135,18 @@ Please contribute Linux instructions.
         is before the system's Python in the path.
     * Ask if the user wants their path restored after the workshop and, if so, ensure this is done.
     
-*   The IPython notebook appears to be running but no output is shown after cells are run.
+*   The Jupyter notebook appears to be running but no output is shown after cells are run.
     *   Ensure that ad blocker extensions are not active in the browser.
     *   Turn off Windows Sophos
         (see [https://github.com/ipython/ipython/wiki/Dev:-Windows-Sophos-issues](https://github.com/ipython/ipython/wiki/Dev:-Windows-Sophos-issues)).
-    *   Try `ipython notebook --ip=localhost`
+    *   Try `jupyter notebook --ip=localhost`
     *   Whitelist `127.0.0.1:8888` in the firewall settings
     *   If all else fails and the user has Canopy,
         notebooks can be opened and run directly from the Canopy GUI.
 
-*   The IPython kernel dies soon after starting in old OSX using Safari (see [this issue](https://github.com/swcarpentry/workshop-template/issues/281#))
+*   The Jupyter kernel dies soon after starting in old OSX using Safari (see [this issue](https://github.com/swcarpentry/workshop-template/issues/281#))
     * Make Chrome or Firefox the default browser
-    * Try `ipython notebook` again from the terminal.
+    * Try `jupyter notebook` again from the terminal.
 
 *   The ggplot package does not get installed by conda (see [this issue](https://github.com/datacarpentry/python-ecology-lesson/issues/164))
     * Try `pip install -U ggplot` (pip should be provided by anaconda).
@@ -160,21 +160,21 @@ Please contribute Linux instructions.
 
 **Windows (Anaconda)**
 
-*   Anaconda apps aren't running (i.e. IPython).
+*   Anaconda apps aren't running (i.e. Jupyter).
     * Make sure Git Bash is running as administrator. To fix permanently, one has to change the settings. When searching for the program, right click on Git Bash, and select 'Properties'. On the 'Compatibility' tab, check the box titled 'Run as Administrator'.
 
-*   New users can't easily open an IPython notebook in an arbitrary directory.
+*   New users can't easily open an Jupyter notebook in an arbitrary directory.
     *   The start menu shortcut created by Anaconda starts a notebook server in `%USERPROFILE%\Documents\IPython Notebooks` by default.
     *   New users, who may be unfamiliar with the command prompt, might have trouble opening a notebook in any other directory.
-    *   A simple batch file with the single-line command `ipython notebook` will start a notebook server in any directory from which it is run.
-    *   To make a batch file script that opens an IPython notebook in whatever directory it's run:
+    *   A simple batch file with the single-line command `jupyter notebook` will start a notebook server in any directory from which it is run.
+    *   To make a batch file script that opens an Jupyter notebook in whatever directory it's run:
         1.   Create a simple text file on the desktop using Right Click->New->Text Document.
-        2.   Re-name it "Start IPython Notebook Here.bat". (Don't forget to change the extension!)
+        2.   Re-name it "Start Jupyter Notebook Here.bat". (Don't forget to change the extension!)
         3.   Open it with Notepad using Right Click->Edit.
-        4.   Add the text "ipython notebook" to the file: it should look just like you would type it in a command prompt.
+        4.   Add the text "jupyter notebook" to the file: it should look just like you would type it in a command prompt.
         5.   Save and close.
     *   Now when a user double clicks on the `.bat` file, a notebook server will spawn in that directory. 
-    *   The user can move or copy the `.bat` file wherever they want their IPython notebook's working directory to be. 
+    *   The user can move or copy the `.bat` file wherever they want their Jupyter notebook's working directory to be. 
     *   Instructors can distribute a copy of the file in the same folder as any example notebooks,
         so the users can just double-click-and-go in the correct directory
         without ever seeing a command-line prompt.
@@ -208,7 +208,7 @@ Please contribute Linux instructions.
 
 **Mac(Anaconda)**
 
-*  If a ValueError about locale and UTF-8 occurs when launching IPython notebook, this document
+*  If a ValueError about locale and UTF-8 occurs when launching Jupyter notebook, this document
    discusses the solution: <http://conda.pydata.org/docs/troubleshooting.html#issue-valueerror-unknown-locale-utf-8-on-mac-os-x>
 
 ---
