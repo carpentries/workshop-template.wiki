@@ -206,6 +206,11 @@ Please contribute Linux instructions.
          4. edit their jupyter notebook shortcut, changing the start in field to the link you just made, put the two arguments before %USERPROFILE% in double quotes, and replace %USERPROFILE% in the target field with the link you just made
     *    This process makes a soft link (symlink) to their users directory without changing their windows username, and uses the soft link for the jupyter notebook.
 
+
+*  Anaconda doesn't install properly (may be due to a previous installation of python)
+    * Download Python 3 from the Python website and use the default package manager pip to install Jupyter Notebook - https://jupyter.org/install.
+
+
 **Mac(Anaconda)**
 
 *  If a ValueError about locale and UTF-8 occurs when launching Jupyter notebook, this document
