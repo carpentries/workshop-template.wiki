@@ -65,6 +65,7 @@ Please contribute Linux instructions.
     *   For me, this looks like `alias python="C:/Users/rbavery/AppData/Local/Continuum/Anaconda3/python.exe"`
     *   Save the .bashrc file. If a .bash_profile exits, delete or move it as it will conflict with .bashrc
     *   Close and reopen GitBash. `python` should open the interpreter
+    *   Anaconda for Windows comes with its own shell [Prompt (Anaconda)] that natively supports commands like `pip`, `conda`, or `python`
 
 *   User has created/saved files and doesn't know where they are
     *   Have users run `cd` after opening Git Bash and before doing anything else -
