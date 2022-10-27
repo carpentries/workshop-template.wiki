@@ -42,8 +42,22 @@ You can add additional keyboard input sources for other languages if you want to
 what an alternate language keyboard will look like, even if you don't have one.
 
 ##### Windows
+If your keyboard has a Numpad (number block usually on the right hand side), you can use the 'Alt-Codes':
+* press and hold down the Alt key on your keyboard
+* while holding, enter a sequence of numbers on the Numpad
+* your intended character should appear
 
-Please contribute Windows instructions.
+Examples 
+| character | key(s) |
+| --------- | ------ |
+| `~`       | alt+0126  |
+| `{`       | alt+0123 |
+| `}`       | alt+0125 |
+| `[`       | alt+0091 |
+| `]`       | alt+0093 |
+| `*`       | alt+0042 |
+
+If your computer has no Numpad, you can click the Windows icon, type in `charmap` and visually find the required font. 
 
 ##### Linux
 
