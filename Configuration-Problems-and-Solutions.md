@@ -231,6 +231,11 @@ Please contribute Linux instructions.
 *  If a ValueError about locale and UTF-8 occurs when launching Jupyter notebook, this document
    discusses the solution: <http://conda.pydata.org/docs/troubleshooting.html#issue-valueerror-unknown-locale-utf-8-on-mac-os-x>
 
+**Windows (Conda-forge)**
+
+*  After setting up Conda-forge for Python, some users may have issues running the `conda activate carpentries` command. Specifically conda can get hung up with a "Solving Environment..." response that will last for minutes to hours. 
+    * In some cases, having users terminate the command and [adding conda forge as a strict channel priority feature](https://conda-forge.org/docs/user/tipsandtricks/#how-to-fix-it) can help. To do so, you can run `conda config --set channel_priority strict`.
+
 ---
 
 #### R
